@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sistem Monitoring Wisatawan</title>
+
+<link rel="stylesheet" href="stylenudt.css">
+
+<!-- Font Awesome -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+    <div class="logo-section">
+        <div class="logo-circle">
+            <i class="fas fa-chart-line"></i>
+        </div>
+        <span class="brand-name">MonitoringWisata</span>
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="#"><i class="fas fa-home"></i> Beranda</a></li>
+        <li><a href="#"><i class="fas fa-database"></i> Data</a></li>
+    </ul>
+</nav>
+
+<!-- Hero Section -->
+<header class="hero">
+    <div class="hero-overlay">
+
+        <h1>Panel Kontrol Wisatawan</h1>
+        <p>Pantau jumlah pengunjung harian secara real-time dan akurat.</p>
+
+        <div class="dashboard-cards">
+
+            <div class="card">
+                <i class="fas fa-users-viewfinder card-icon"></i>
+                <h3>Total Pengunjung</h3>
+                <p id="counter">0</p>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-map-location-dot card-icon"></i>
+                <h3>Sisa Kuota</h3>
+                <p id="quota">500</p>
+            </div>
+
+        </div>
+
+    </div>
+</header>
+
+<!-- Admin Panel -->
+<section class="admin-panel">
+
+    <div class="form-card">
+
+        <h2>Input Data Baru</h2>
+
+        <div class="input-box">
+            <input type="number" id="visitorInput" placeholder="Jumlah orang...">
+            <button onclick="tambahData()">Update</button>
+        </div>
+
+        <button class="btn-reset" onclick="hapusData()">Reset Harian</button>
+
+    </div>
+
+</section>
+
+<script src="javascriptndut.js"></script>
+
+</body>
+</html>
